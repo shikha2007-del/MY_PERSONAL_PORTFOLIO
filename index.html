@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shikha Yadav | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Shikha<span>.</span></a>
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- HOME SECTION -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Shikha Yadav</span></h1>
+            <h2>Aspiring Software Developer</h2>
+            <p class="description">I am a Computer Science and Engineering student specializing in Artificial Intelligence. I enjoy learning new technologies, solving problems and developing practical web applications.</p>
+            <div class="home-buttons">
+                <a href="#projects" class="btn">View My Projects</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+                <a href="Shikha_Resume.pdf" class="resume-btn" download="Shikha_Resume.pdf"><i class="fas fa-download"></i>Download Resume</a>
+            </div>
+        </div>
+        <div class="home-card">
+            <div class="developer-top">
+                <span class="status-dot"></span>
+                <span>DEVELOPER PROFILE</span>
+            </div>
+            <div class="code-icon"><i class="fas fa-laptop-code"></i></div>
+            <h2>Software Developer</h2>
+            <p class="developer-role">B.Tech CSE (Artificial Intelligence)</p>
+            <div class="card-line"></div>
+            <div class="developer-focus">
+                <span><i class="fas fa-code"></i> Web Development</span>
+                <span><i class="fas fa-database"></i> Backend & Database</span>
+                <span><i class="fas fa-brain"></i> Problem Solving</span>
+            </div>
+            <p class="card-small">Learn · Build · Solve · Grow</p>
+        </div>
+    </section>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="about-content">
+            <p>Hello! I am Shikha Yadav, a B.Tech student in Computer Science and Engineering (Artificial Intelligence) at the University of Lucknow.</p>
+            <p>I am interested in software development, web technologies and problem-solving. I have developed projects using frontend and backend technologies to improve my practical programming skills.</p>
+            <p>My goal is to become a skilled software developer, gain industry experience and continuously improve my technical knowledge.</p>
+        </div>
+    </section>
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section skills-section">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <!-- Programming Languages -->
+            <div class="skill-card">
+                <h3>Programming Languages</h3>
+                <div class="skill-item"><i class="fa-brands fa-java"></i><span>Java</span></div>
+                <div class="skill-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+                <div class="skill-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+            </div>
+            <!-- Frontend Development -->
+            <div class="skill-card">
+                <h3>Frontend Development</h3>
+                <div class="skill-item"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+                <div class="skill-item"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+                <div class="skill-item"><i class="fa-brands fa-react"></i><span>React.js</span></div>
+                <div class="skill-item"><i class="fa-solid fa-wind"></i><span>Tailwind CSS</span></div>
+            </div>
+            <!-- Backend & Database -->
+            <div class="skill-card">
+                <h3>Backend & Database</h3>
+                <div class="skill-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+                <div class="skill-item"><i class="fa-solid fa-server"></i><span>Express.js</span></div>
+                <div class="skill-item"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
+                <div class="skill-item"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+            </div>
+
+            <!-- Tools & Platforms -->
+            <div class="skill-card">
+                <h3>Tools & Platforms</h3>
+                <div class="skill-item"><i class="fa-brands fa-git-alt"></i><span>Git & GitHub</span></div>
+                <div class="skill-item"><i class="fa-solid fa-code"></i><span>VS Code</span></div>
+                <div class="skill-item"><i class="fa-solid fa-cloud"></i><span>Netlify</span></div>
+                <div class="skill-item"><i class="fa-solid fa-server"></i><span>Render</span></div>
+                <div class="skill-item"><i class="fa-solid fa-code"></i><span>GeeksforGeeks</span></div>
+                <div class="skill-item"><i class="fa-solid fa-code"></i><span>LeetCode</span></div>
+            </div>
+        </div>
+    </section>
+    <!-- PROJECTS SECTION -->
+     <section id="projects" class="section">
+        <h2 class="section-title">My <span>Projects</span></h2>
+        <div class="projects-container">
+            <!-- PROJECT 1 -->
+            <div class="project-card">
+                <h3>Finora - Personal Finance Dashboard</h3>
+                <p>A personal finance management dashboard that helps users manage and track their income and expenses through a clean interface and visual charts.</p>
+                <p class="tech">HTML · CSS · JavaScript · Tailwind CSS · Chart.js · Node.js · MongoDB</p>
+                <div class="project-links">
+                    <a href="https://finora-personal-finance-dashboard.netlify.app/" target="_blank">Live Demo ↗</a>
+                    <a href="https://github.com/shikha2007-del/Finora-Personal-Finance-Dashboard" target="_blank">GitHub ↗</a>
+                </div>
+            </div>
+            <!-- PROJECT 2 -->
+             <div class="project-card">
+                <h3>ConnectMeet - Video Conferencing App</h3>
+                <p>A video conferencing application that supports online meetings, real-time communication, chat and screen sharing.</p>
+                <p class="tech">React.js · Node.js · Express.js · Socket.IO · WebRTC · MongoDB</p>
+                <div class="project-links">
+                    <a href="https://myconnectmeet.netlify.app/" target="_blank">Live Demo ↗</a>
+                    <a href="https://github.com/shikha2007-del/ConnectMeet" target="_blank">GitHub ↗</a>
+                </div>
+            </div>
+            <!-- PROJECT 3 -->
+             <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p>A responsive personal website to showcase my education, skills, projects and professional profile.</p>
+                <p class="tech">HTML · CSS · JavaScript</p>
+                <div class="project-links">
+                    <a href="#home">View Portfolio ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- EDUCATION & TRAINING -->
+    <section id="education" class="section skills-section">
+        <h2 class="section-title">Education & <span>Training</span></h2>
+        <div class="education-container">
+            <!-- Education -->
+            <div class="education-card">
+                <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div class="education-content">
+                    <span class="education-date">2024 – 2028</span>
+                    <h3>Bachelor of Technology (B.Tech)</h3>
+                    <h4>Computer Science and Engineering</h4>
+                    <p>Specialization: Artificial Intelligence</p>
+                    <p class="education-institute">University of Lucknow</p>
+                    <span class="education-status">Currently Pursuing</span>
+                </div>
+            </div>
+            <!-- Training -->
+            <div class="education-card">
+                <div class="education-icon"><i class="fas fa-laptop-code"></i></div>
+                <div class="education-content">
+                    <span class="education-date">5 June – 5 September 2026</span>
+                    <h3>Full Stack Development</h3>
+                    <h4>Bleep Education</h4>
+                    <p>Completed 2 months of summer training and 1 month of internship.</p>
+                    <p>Gained practical experience in web development and project development.</p>
+                    <p><strong>Projects:</strong> Finora – Personal Finance Dashboard and Personal Portfolio.</p>
+                    <span class="education-status">Completed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- CONTACT SECTION -->
+     <section id="contact" class="section">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <p class="contact-description">I'm looking forward to connecting with professionals, exploring internship opportunities, and contributing to exciting projects.</p>
+        <div class="contact-box">
+            <p><strong>Email: </strong><a href="mailto:shikhaydv2007@gmail.com">shikhaydv2007@gmail.com</a></p>
+            <p> <strong>LinkedIn: </strong><a href="https://www.linkedin.com/in/shikha-yadav-580491381/" target="_blank">Visit my LinkedIn</a></p>
+            <p><strong>GitHub: </strong><a href="https://github.com/shikha2007-del" target="_blank">Visit my GitHub</a></p>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer>
+        <p>© <span id="year"></span> Shikha Yadav. All Rights Reserved.</p>
+        <p>Designed and developed by Shikha Yadav.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
